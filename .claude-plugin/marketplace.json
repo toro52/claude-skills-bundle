@@ -1,0 +1,7 @@
+{
+  "name": "toro52",
+  "owner": { "name": "toro52" },
+  "plugins": [
+    { "name": "toro-skills", "source": "./", "description": "Skills Strix, OmniRoute et GitHub" }
+  ]
+}
